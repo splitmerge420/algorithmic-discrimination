@@ -1,0 +1,1 @@
+# Algorithmic Discrimination Research\n\nAlgorithmic Discrimination Research - Evidence-based systemic critique.\n\nKeywords: algorithm, discrimination\n\nView full investigation: https://ai-labor-truth.manus.space
